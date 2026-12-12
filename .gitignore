@@ -1,0 +1,12 @@
+# Secret API key - never upload this!
+.env
+
+# Virtual environment (anyone can recreate it from requirements.txt)
+.venv/
+
+# Your personal task data
+tasks.json
+
+# Python cache files
+__pycache__/
+*.pyc

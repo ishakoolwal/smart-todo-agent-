@@ -78,8 +78,8 @@ to_do_agent/
 **1. Clone the project**
 
 ```bash
-git clone https://github.com/<your-username>/smart-todo-agent.git
-cd smart-todo-agent
+git clone https://github.com/ishakoolwal/smart-todo-agent-.git
+cd smart-todo-agent-
 ```
 
 **2. Create and activate a virtual environment**
